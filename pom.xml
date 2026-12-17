@@ -39,7 +39,6 @@
             </plugin>
 
 
-                  <!-- some changes -->
             <!-- JUnit Test Execution -->
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
