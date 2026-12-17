@@ -38,6 +38,8 @@
                 <version>3.13.0</version>
             </plugin>
 
+
+                  <!-- some changes -->
             <!-- JUnit Test Execution -->
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
@@ -48,4 +50,4 @@
         </plugins>
     </build>
 </project>
-<!-- some changes -->
+
