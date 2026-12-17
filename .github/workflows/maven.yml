@@ -25,7 +25,7 @@ jobs:
 
       - name: Build Docker Image (PR check)
         if: github.event_name == 'pull_request'
-        run: docker build -t student-grade-calculator .
+        run: docker build -t oee .
 
       - name: Log in to Docker Hub
         if: github.event_name == 'push'
@@ -39,5 +39,5 @@ jobs:
         env:
           DOCKERHUB_USERNAME: ${{ secrets.DOCKERHUB_USERNAME }}
         run: |
-          docker build -t "$DOCKERHUB_USERNAME/student-grade-calculator:latest" .
-          docker push "$DOCKERHUB_USERNAME/student-grade-calculator:latest"
+          docker build -t "$DOCKERHUB_USERNAME/oee:latest" .
+          docker push "$DOCKERHUB_USERNAME/oee:latest"
